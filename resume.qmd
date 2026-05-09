@@ -1,0 +1,39 @@
+---
+title: "Resume"
+description: "Resume for Cole deMoet."
+---
+
+
+# Professional Summary
+
+Results-oriented marketing and analytics student/professional with a strong foundation in data analysis, digital strategy, and performance reporting. Skilled in using analytics tools to uncover insights and support decision-making.
+
+# Technical Skills
+
+- **Analytics:** Google Analytics, Excel, SQL, R, Python
+- **Marketing:** SEO, campaign strategy, paid media, customer segmentation
+- **Web:** Quarto, GitHub Pages, HTML/CSS, dashboard reporting
+- **Communication:** Data storytelling, presentations, executive summaries
+
+# Education
+
+| Degree | Year | Department | Institution |
+|---|---:|---|---|
+| Business Administration | In Progress | College of Business | Cal poly Pomona |
+
+# Experience
+
+## Machinist/Inspector, Mindrum Precision, Rancho Cucamonga
+*June 2021 - August 2021*
+
+- Operated precision machines to produce parts for NASA, the US military, SpaceX, JPL, and other space companies.
+- Inspected and verified parts to ensure they met strict safety specifications.
+- Cleaned parts thoroughly to remove metal scraps and ensure quality standards were met.
+
+## Manager, Dairy Queen, Rancho Cucamonga
+*November 2023 - Present*
+
+- Delegated tasks to team members to optimize workflow and ensure timely order preparation in a fast paced environment.
+- Managed customer complaints and ensured a high level of customer satisfaction.
+- Prepared orders and supervised daily operations to ensure efficiency.
+

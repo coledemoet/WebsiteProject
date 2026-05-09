@@ -1,0 +1,53 @@
+---
+title: "Marketing Analytics Case Study"
+subtitle: "Campaign Performance, Insights, and Recommendations"
+author: "[Your Name]"
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+    transition: fade
+---
+
+## Objective
+
+Analyze campaign performance across marketing channels and recommend actions to improve conversion, efficiency, and revenue.
+
+## Business Question
+
+Which marketing channels are producing the strongest results, and where should the team focus future optimization?
+
+## Method
+
+- Collected campaign spend, conversion, and revenue data.
+- Compared channels using conversions, revenue, and return on ad spend.
+- Identified opportunities for testing and budget reallocation.
+
+## Sample Findings
+
+| Channel | Strength | Opportunity |
+|---|---|---|
+| Paid Search | Highest revenue | Improve cost efficiency |
+| Email | Strong conversion volume | Personalize by segment |
+| Organic Search | Efficient traffic source | Expand SEO content |
+| Social | Awareness driver | Improve landing page fit |
+
+## Recommendation 1
+
+Reallocate a portion of low-performing paid budget into channels with stronger return on ad spend.
+
+## Recommendation 2
+
+Use A/B testing on landing pages and email subject lines to improve conversion rate.
+
+## Recommendation 3
+
+Build a recurring dashboard so stakeholders can track channel performance weekly.
+
+## Technical Skills Demonstrated
+
+- Quarto website publishing
+- Revealjs presentation design
+- Marketing analytics storytelling
+- KPI interpretation
+- Dashboard communication

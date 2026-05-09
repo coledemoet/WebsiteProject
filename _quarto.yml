@@ -1,0 +1,41 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Cole deMoet"
+  description: "Professional portfolio for marketing analytics, digital strategy, dashboards, and presentations."
+  site-url: "https://YOUR-GITHUB-USERNAME.github.io/YOUR-REPO-NAME/"
+  repo-url: "https://github.com/YOUR-GITHUB-USERNAME/YOUR-REPO-NAME"
+  navbar:
+    left:
+      - text: "Home"
+        href: index.qmd
+      - text: "Projects"
+        href: marketing-analytics.qmd
+      - text: "Strategic Marketing"
+        href: strategic-marketing.qmd
+      - text: "Dashboard"
+        href: dashboard/index.qmd
+      - text: "Presentation"
+        href: presentation/index.qmd
+      - text: "Résumé"
+        href: resume.qmd
+    right:
+      - icon: github
+        href: "https://github.com/YOUR-GITHUB-USERNAME"
+      - icon: linkedin
+        href: "https://www.linkedin.com/in/YOUR-LINKEDIN/"
+  page-footer:
+    center: "© 2026 Cole deMoet | Built with Quarto"
+  google-analytics: "G-XXXXXXXXXX"
+
+format:
+  html:
+    theme: [flatly, theme.scss]
+    toc: true
+    page-layout: full
+    smooth-scroll: true
+    link-external-newwindow: true
+    include-in-header: includes/gtm-head.html
+    include-before-body: includes/gtm-body.html

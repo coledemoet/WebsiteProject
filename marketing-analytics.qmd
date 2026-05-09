@@ -1,0 +1,18 @@
+---
+title: "Projects"
+description: "Selected marketing analytics and digital marketing projects by [Your Name]."
+listing:
+  contents: listings
+  type: grid
+  categories: true
+  sort: "date desc"
+---
+
+Below are selected projects that highlight my experience applying marketing analytics, digital strategy, and data visualization to real-world business questions.
+
+## What You'll Find
+
+- **Campaign Performance Analysis:** Evaluating paid, owned, and earned media using conversion and engagement metrics.
+- **Data Visualization:** Turning raw marketing data into dashboards and executive-ready insights.
+- **SEO & Web Analytics:** Using site behavior and search data to improve discoverability and conversion.
+- **Customer & Market Insights:** Segmenting audiences and translating findings into strategy.
