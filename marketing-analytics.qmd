@@ -1,6 +1,6 @@
 ---
 title: "Projects"
-description: "Selected marketing analytics and digital marketing projects by [Your Name]."
+description: "Selected marketing analytics and digital marketing projects by Cole deMoet."
 listing:
   contents: listings
   type: grid
